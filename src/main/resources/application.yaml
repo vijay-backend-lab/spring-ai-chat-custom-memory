@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: spring-ai-chat
+  ai:
+    google:
+     genai:
+       api-key: ${GOOGLE_GENAI_API_KEY}
+       chat:
+         options:
+           model: gemini-2.5-flash-lite
